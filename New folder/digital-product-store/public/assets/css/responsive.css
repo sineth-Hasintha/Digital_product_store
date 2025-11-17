@@ -1,0 +1,43 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 1200px) {
+    /* Styles for tablets and smaller devices */
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .header, .footer {
+        text-align: center;
+    }
+
+    .product {
+        flex: 1 1 45%; /* Two products per row */
+        margin: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Styles for mobile devices */
+    .header, .footer {
+        padding: 10px;
+    }
+
+    .product {
+        flex: 1 1 100%; /* One product per row */
+        margin: 5px 0;
+    }
+
+    .nav {
+        display: block;
+        text-align: center;
+    }
+
+    .nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
